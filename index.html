@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>One Piece — Straw Hat Crew</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@400;600;900&family=Noto+Serif+JP:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ── Splash Screen ─────────────────────────────────── -->
+<div id="splash">
+    <div class="splash-ocean"></div>
+    <div class="splash-overlay"></div>
+    <div class="splash-content">
+        <img src="onepiecewhitetransparentlogo.png" alt="One Piece" class="splash-logo">
+        <p class="splash-sub">STRAW HAT PIRATES</p>
+        <p class="splash-sub2">麦わら海賊団</p>
+        <button id="splash-enter">
+            <span>SET SAIL</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+    </div>
+    <div class="splash-crew-img">
+        <img src="together.jpg" alt="Straw Hat Crew">
+    </div>
+</div>
+
+<!-- ── Global Canvas ─────────────────────────────────── -->
+<canvas id="particle-canvas"></canvas>
+
+<!-- ── Crew Nav ──────────────────────────────────────── -->
+<nav class="crew-nav">
+    <div class="nav-label">CREW</div>
+    <div class="nav-dots" id="nav-dots"></div>
+</nav>
+
+<!-- ── Progress Bar ──────────────────────────────────── -->
+<div class="progress-bar" id="progress-bar"></div>
+
+<!-- ── Main ──────────────────────────────────────────── -->
+<div class="scroll-container" id="scroll-container">
+
+    <!-- 0 · Luffy -->
+    <section class="character-section" data-index="0">
+        <div class="wave-bg"></div>
+        <div class="jp-bg"></div>
+        <div class="scan-lines"></div>
+        <div class="devil-fruit-fx" id="fx-0"></div>
+
+        <div class="character-info">
+            <div class="info-tag">No. 01</div>
+            <h2 class="character-name">Monkey D.<br><span>Luffy</span></h2>
+            <p class="character-role">⚓ Captain</p>
+            <p class="character-jp">モンキー・D・ルフィ</p>
+            <p class="character-quote">"I'm gonna be King of the Pirates!"</p>
+            <div class="stats">
+                <div class="stat-row"><span>Strength</span><div class="stat-bar"><div class="stat-fill" style="--w:98%"></div></div></div>
+                <div class="stat-row"><span>Speed</span><div class="stat-bar"><div class="stat-fill" style="--w:90%"></div></div></div>
+                <div class="stat-row"><span>Haki</span><div class="stat-bar"><div class="stat-fill" style="--w:99%"></div></div></div>
+            </div>
+            <div class="bounty-badge">
+                <span class="bounty-label">BOUNTY</span>
+                <span class="bounty-value">3,000,000,000</span>
+                <span class="bounty-currency">Berries</span>
+            </div>
+        </div>
+
+        <div class="character-display">
+            <div class="glow-backdrop"></div>
+            <div class="energy-ring"></div>
+            <div class="energy-ring ring2"></div>
+            <img src="lufybgremoved.png" alt="Monkey D. Luffy" class="character-image" data-parallax>
+        </div>
+
+        <div class="wanted-poster">
+            <img src="wantedblank2.jpg" alt="wanted" class="wanted-bg">
+            <img src="lufybgremoved.png" alt="Monkey D. Luffy" class="wanted-face">
+            <div class="wanted-name">MONKEY D. LUFFY</div>
+            <div class="wanted-amount">฿3,000,000,000</div>
+        </div>
+
+        <button class="next-button"><span class="btn-text">NEXT</span><span class="btn-arrow">›</span></button>
+    </section>
+
+    <!-- 1 · Zoro -->
+    <section class="character-section" data-index="1">
+        <div class="wave-bg"></div>
+        <div class="jp-bg"></div>
+        <div class="scan-lines"></div>
+        <div class="devil-fruit-fx" id="fx-1"></div>
+
+        <div class="character-info">
+            <div class="info-tag">No. 02</div>
+            <h2 class="character-name">Roronoa<br><span>Zoro</span></h2>
+            <p class="character-role">⚔ Swordsman</p>
+            <p class="character-jp">ロロノア・ゾロ</p>
+            <p class="character-quote">"Nothing happened."</p>
+            <div class="stats">
+                <div class="stat-row"><span>Strength</span><div class="stat-bar"><div class="stat-fill" style="--w:97%"></div></div></div>
+                <div class="stat-row"><span>Speed</span><div class="stat-bar"><div class="stat-fill" style="--w:88%"></div></div></div>
+                <div class="stat-row"><span>Haki</span><div class="stat-bar"><div class="stat-fill" style="--w:95%"></div></div></div>
+            </div>
+            <div class="bounty-badge">
+                <span class="bounty-label">BOUNTY</span>
+                <span class="bounty-value">1,111,000,000</span>
+                <span class="bounty-currency">Berries</span>
+            </div>
+        </div>
+
+        <div class="character-display">
+            <div class="glow-backdrop"></div>
+            <div class="energy-ring"></div>
+            <div class="energy-ring ring2"></div>
+            <img src="zoro_no_bg.png" alt="Roronoa Zoro" class="character-image" data-parallax>
+        </div>
+
+        <div class="wanted-poster">
+            <img src="wantedblank2.jpg" alt="wanted" class="wanted-bg">
+            <img src="zoro.jpg" alt="Roronoa Zoro" class="wanted-face">
+            <div class="wanted-name">RORONOA ZORO</div>
+            <div class="wanted-amount">฿1,111,000,000</div>
+        </div>
+
+        <button class="next-button"><span class="btn-text">NEXT</span><span class="btn-arrow">›</span></button>
+    </section>
+
+    <!-- 2 · Nami -->
+    <section class="character-section" data-index="2">
+        <div class="wave-bg"></div>
+        <div class="jp-bg"></div>
+        <div class="scan-lines"></div>
+        <div class="devil-fruit-fx" id="fx-2"></div>
+
+        <div class="character-info">
+            <div class="info-tag">No. 03</div>
+            <h2 class="character-name">Nami<br><span>&nbsp;</span></h2>
+            <p class="character-role">🌩 Navigator</p>
+            <p class="character-jp">ナミ</p>
+            <p class="character-quote">"I'll draw a map of the whole world!"</p>
+            <div class="stats">
+                <div class="stat-row"><span>Strength</span><div class="stat-bar"><div class="stat-fill" style="--w:55%"></div></div></div>
+                <div class="stat-row"><span>Speed</span><div class="stat-bar"><div class="stat-fill" style="--w:75%"></div></div></div>
+                <div class="stat-row"><span>Navigation</span><div class="stat-bar"><div class="stat-fill" style="--w:100%"></div></div></div>
+            </div>
+            <div class="bounty-badge">
+                <span class="bounty-label">BOUNTY</span>
+                <span class="bounty-value">366,000,000</span>
+                <span class="bounty-currency">Berries</span>
+            </div>
+        </div>
+
+        <div class="character-display">
+            <div class="glow-backdrop"></div>
+            <div class="energy-ring"></div>
+            <div class="energy-ring ring2"></div>
+            <img src="nami-removebg-preview.png" alt="Nami" class="character-image" data-parallax>
+        </div>
+
+        <div class="wanted-poster">
+            <img src="wantedblank2.jpg" alt="wanted" class="wanted-bg">
+            <img src="nami.jpg" alt="Nami" class="wanted-face">
+            <div class="wanted-name">NAMI</div>
+            <div class="wanted-amount">฿366,000,000</div>
+        </div>
+
+        <button class="next-button"><span class="btn-text">NEXT</span><span class="btn-arrow">›</span></button>
+    </section>
+
+    <!-- 3 · Usopp -->
+    <section class="character-section" data-index="3">
+        <div class="wave-bg"></div>
+        <div class="jp-bg"></div>
+        <div class="scan-lines"></div>
+        <div class="devil-fruit-fx" id="fx-3"></div>
+
+        <div class="character-info">
+            <div class="info-tag">No. 04</div>
+            <h2 class="character-name">Usopp<br><span>&nbsp;</span></h2>
+            <p class="character-role">🎯 Sharpshooter</p>
+            <p class="character-jp">ウソップ</p>
+            <p class="character-quote">"I am the great warrior Sogeking!"</p>
+            <div class="stats">
+                <div class="stat-row"><span>Strength</span><div class="stat-bar"><div class="stat-fill" style="--w:50%"></div></div></div>
+                <div class="stat-row"><span>Accuracy</span><div class="stat-bar"><div class="stat-fill" style="--w:99%"></div></div></div>
+                <div class="stat-row"><span>Courage</span><div class="stat-bar"><div class="stat-fill" style="--w:70%"></div></div></div>
+            </div>
+            <div class="bounty-badge">
+                <span class="bounty-label">BOUNTY</span>
+                <span class="bounty-value">500,000,000</span>
+                <span class="bounty-currency">Berries</span>
+            </div>
+        </div>
+
+        <div class="character-display">
+            <div class="glow-backdrop"></div>
+            <div class="energy-ring"></div>
+            <div class="energy-ring ring2"></div>
+            <img src="usopp.png" alt="Usopp" class="character-image" data-parallax>
+        </div>
+
+        <div class="wanted-poster">
+            <img src="wantedblank2.jpg" alt="wanted" class="wanted-bg">
+            <img src="usopp.png" alt="Usopp" class="wanted-face">
+            <div class="wanted-name">USOPP</div>
+            <div class="wanted-amount">฿500,000,000</div>
+        </div>
+
+        <button class="next-button"><span class="btn-text">NEXT</span><span class="btn-arrow">›</span></button>
+    </section>
+
+    <!-- 4 · Sanji -->
+    <section class="character-section" data-index="4">
+        <div class="wave-bg"></div>
+        <div class="jp-bg"></div>
+        <div class="scan-lines"></div>
+        <div class="devil-fruit-fx" id="fx-4"></div>
+
+        <div class="character-info">
+            <div class="info-tag">No. 05</div>
+            <h2 class="character-name">Vinsmoke<br><span>Sanji</span></h2>
+            <p class="character-role">🔥 Cook</p>
+            <p class="character-jp">ヴィンスモーク・サンジ</p>
+            <p class="character-quote">"A chef's hands are his life."</p>
+            <div class="stats">
+                <div class="stat-row"><span>Strength</span><div class="stat-bar"><div class="stat-fill" style="--w:95%"></div></div></div>
+                <div class="stat-row"><span>Speed</span><div class="stat-bar"><div class="stat-fill" style="--w:97%"></div></div></div>
+                <div class="stat-row"><span>Haki</span><div class="stat-bar"><div class="stat-fill" style="--w:90%"></div></div></div>
+            </div>
+            <div class="bounty-badge">
+                <span class="bounty-label">BOUNTY</span>
+                <span class="bounty-value">1,032,000,000</span>
+                <span class="bounty-currency">Berries</span>
+            </div>
+        </div>
+
+        <div class="character-display">
+            <div class="glow-backdrop"></div>
+            <div class="energy-ring"></div>
+            <div class="energy-ring ring2"></div>
+            <img src="sanji-removebg-preview.png" alt="Sanji" class="character-image" data-parallax>
+        </div>
+
+        <div class="wanted-poster">
+            <img src="wantedblank2.jpg" alt="wanted" class="wanted-bg">
+            <img src="sanji.jpg" alt="Sanji" class="wanted-face">
+            <div class="wanted-name">VINSMOKE SANJI</div>
+            <div class="wanted-amount">฿1,032,000,000</div>
+        </div>
+
+        <button class="next-button"><span class="btn-text">NEXT</span><span class="btn-arrow">›</span></button>
+    </section>
+
+    <!-- 5 · Chopper -->
+    <section class="character-section" data-index="5">
+        <div class="wave-bg"></div>
+        <div class="jp-bg"></div>
+        <div class="scan-lines"></div>
+        <div class="devil-fruit-fx" id="fx-5"></div>
+
+        <div class="character-info">
+            <div class="info-tag">No. 06</div>
+            <h2 class="character-name">Tony Tony<br><span>Chopper</span></h2>
+            <p class="character-role">🍭 Doctor</p>
+            <p class="character-jp">トニートニー・チョッパー</p>
+            <p class="character-quote">"I'll cure any disease in the world!"</p>
+            <div class="stats">
+                <div class="stat-row"><span>Strength</span><div class="stat-bar"><div class="stat-fill" style="--w:72%"></div></div></div>
+                <div class="stat-row"><span>Medicine</span><div class="stat-bar"><div class="stat-fill" style="--w:100%"></div></div></div>
+                <div class="stat-row"><span>Cuteness</span><div class="stat-bar"><div class="stat-fill" style="--w:100%"></div></div></div>
+            </div>
+            <div class="bounty-badge">
+                <span class="bounty-label">BOUNTY</span>
+                <span class="bounty-value">1,000</span>
+                <span class="bounty-currency">Berries</span>
+            </div>
+        </div>
+
+        <div class="character-display">
+            <div class="glow-backdrop"></div>
+            <div class="energy-ring"></div>
+            <div class="energy-ring ring2"></div>
+            <img src="tonytonychopper-removebg-preview.png" alt="Tony Tony Chopper" class="character-image" data-parallax>
+        </div>
+
+        <div class="wanted-poster">
+            <img src="wantedblank2.jpg" alt="wanted" class="wanted-bg">
+            <img src="tonytonychopper.jpg" alt="Chopper" class="wanted-face">
+            <div class="wanted-name">TONY TONY CHOPPER</div>
+            <div class="wanted-amount">฿1,000</div>
+        </div>
+
+        <button class="next-button"><span class="btn-text">NEXT</span><span class="btn-arrow">›</span></button>
+    </section>
+
+    <!-- 6 · Robin -->
+    <section class="character-section" data-index="6">
+        <div class="wave-bg"></div>
+        <div class="jp-bg"></div>
+        <div class="scan-lines"></div>
+        <div class="devil-fruit-fx" id="fx-6"></div>
+
+        <div class="character-info">
+            <div class="info-tag">No. 07</div>
+            <h2 class="character-name">Nico<br><span>Robin</span></h2>
+            <p class="character-role">📜 Archaeologist</p>
+            <p class="character-jp">ニコ・ロビン</p>
+            <p class="character-quote">"I want to live!"</p>
+            <div class="stats">
+                <div class="stat-row"><span>Strength</span><div class="stat-bar"><div class="stat-fill" style="--w:82%"></div></div></div>
+                <div class="stat-row"><span>Intelligence</span><div class="stat-bar"><div class="stat-fill" style="--w:99%"></div></div></div>
+                <div class="stat-row"><span>Haki</span><div class="stat-bar"><div class="stat-fill" style="--w:78%"></div></div></div>
+            </div>
+            <div class="bounty-badge">
+                <span class="bounty-label">BOUNTY</span>
+                <span class="bounty-value">930,000,000</span>
+                <span class="bounty-currency">Berries</span>
+            </div>
+        </div>
+
+        <div class="character-display">
+            <div class="glow-backdrop"></div>
+            <div class="energy-ring"></div>
+            <div class="energy-ring ring2"></div>
+            <img src="nicorobin-removebg-preview.png" alt="Nico Robin" class="character-image" data-parallax>
+        </div>
+
+        <div class="wanted-poster">
+            <img src="wantedblank2.jpg" alt="wanted" class="wanted-bg">
+            <img src="nicorobin.png" alt="Nico Robin" class="wanted-face">
+            <div class="wanted-name">NICO ROBIN</div>
+            <div class="wanted-amount">฿930,000,000</div>
+        </div>
+
+        <button class="next-button"><span class="btn-text">NEXT</span><span class="btn-arrow">›</span></button>
+    </section>
+
+    <!-- 7 · Franky -->
+    <section class="character-section" data-index="7">
+        <div class="wave-bg"></div>
+        <div class="jp-bg"></div>
+        <div class="scan-lines"></div>
+        <div class="devil-fruit-fx" id="fx-7"></div>
+
+        <div class="character-info">
+            <div class="info-tag">No. 08</div>
+            <h2 class="character-name">Franky<br><span>&nbsp;</span></h2>
+            <p class="character-role">🔧 Shipwright</p>
+            <p class="character-jp">フランキー</p>
+            <p class="character-quote">"SUPER!"</p>
+            <div class="stats">
+                <div class="stat-row"><span>Strength</span><div class="stat-bar"><div class="stat-fill" style="--w:91%"></div></div></div>
+                <div class="stat-row"><span>Firepower</span><div class="stat-bar"><div class="stat-fill" style="--w:95%"></div></div></div>
+                <div class="stat-row"><span>Engineering</span><div class="stat-bar"><div class="stat-fill" style="--w:100%"></div></div></div>
+            </div>
+            <div class="bounty-badge">
+                <span class="bounty-label">BOUNTY</span>
+                <span class="bounty-value">394,000,000</span>
+                <span class="bounty-currency">Berries</span>
+            </div>
+        </div>
+
+        <div class="character-display">
+            <div class="glow-backdrop"></div>
+            <div class="energy-ring"></div>
+            <div class="energy-ring ring2"></div>
+            <img src="Franky_Iron_Pirate_Poster_Wallpaper_____One_Piece_4K-removebg-preview.png" alt="Franky" class="character-image" data-parallax>
+        </div>
+
+        <div class="wanted-poster">
+            <img src="wantedblank2.jpg" alt="wanted" class="wanted-bg">
+            <img src="Franky_Iron_Pirate_Poster_Wallpaper_____One_Piece_4K-removebg-preview.png" alt="Franky" class="wanted-face">
+            <div class="wanted-name">FRANKY</div>
+            <div class="wanted-amount">฿394,000,000</div>
+        </div>
+
+        <button class="next-button"><span class="btn-text">NEXT</span><span class="btn-arrow">›</span></button>
+    </section>
+
+    <!-- 8 · Brook -->
+    <section class="character-section" data-index="8">
+        <div class="wave-bg"></div>
+        <div class="jp-bg"></div>
+        <div class="scan-lines"></div>
+        <div class="devil-fruit-fx" id="fx-8"></div>
+
+        <div class="character-info">
+            <div class="info-tag">No. 09</div>
+            <h2 class="character-name">Brook<br><span>&nbsp;</span></h2>
+            <p class="character-role">🎵 Musician</p>
+            <p class="character-jp">ブルック</p>
+            <p class="character-quote">"Yohohoho! May I see your panties?"</p>
+            <div class="stats">
+                <div class="stat-row"><span>Strength</span><div class="stat-bar"><div class="stat-fill" style="--w:80%"></div></div></div>
+                <div class="stat-row"><span>Speed</span><div class="stat-bar"><div class="stat-fill" style="--w:93%"></div></div></div>
+                <div class="stat-row"><span>Soul Power</span><div class="stat-bar"><div class="stat-fill" style="--w:88%"></div></div></div>
+            </div>
+            <div class="bounty-badge">
+                <span class="bounty-label">BOUNTY</span>
+                <span class="bounty-value">383,000,000</span>
+                <span class="bounty-currency">Berries</span>
+            </div>
+        </div>
+
+        <div class="character-display">
+            <div class="glow-backdrop"></div>
+            <div class="energy-ring"></div>
+            <div class="energy-ring ring2"></div>
+            <img src="brookbgremoved.png" alt="Brook" class="character-image" data-parallax>
+        </div>
+
+        <div class="wanted-poster">
+            <img src="wantedblank2.jpg" alt="wanted" class="wanted-bg">
+            <img src="brookbgremoved.png" alt="Brook" class="wanted-face">
+            <div class="wanted-name">BROOK</div>
+            <div class="wanted-amount">฿383,000,000</div>
+        </div>
+
+        <button class="next-button"><span class="btn-text">NEXT</span><span class="btn-arrow">›</span></button>
+    </section>
+
+    <!-- 9 · Jinbe -->
+    <section class="character-section" data-index="9">
+        <div class="wave-bg"></div>
+        <div class="jp-bg"></div>
+        <div class="scan-lines"></div>
+        <div class="devil-fruit-fx" id="fx-9"></div>
+
+        <div class="character-info">
+            <div class="info-tag">No. 10</div>
+            <h2 class="character-name">Jinbe<br><span>&nbsp;</span></h2>
+            <p class="character-role">🌊 Helmsman</p>
+            <p class="character-jp">ジンベエ</p>
+            <p class="character-quote">"Shed your tears and move forward!"</p>
+            <div class="stats">
+                <div class="stat-row"><span>Strength</span><div class="stat-bar"><div class="stat-fill" style="--w:96%"></div></div></div>
+                <div class="stat-row"><span>Haki</span><div class="stat-bar"><div class="stat-fill" style="--w:92%"></div></div></div>
+                <div class="stat-row"><span>Fishman Karate</span><div class="stat-bar"><div class="stat-fill" style="--w:100%"></div></div></div>
+            </div>
+            <div class="bounty-badge">
+                <span class="bounty-label">BOUNTY</span>
+                <span class="bounty-value">1,100,000,000</span>
+                <span class="bounty-currency">Berries</span>
+            </div>
+        </div>
+
+        <div class="character-display">
+            <div class="glow-backdrop"></div>
+            <div class="energy-ring"></div>
+            <div class="energy-ring ring2"></div>
+            <img src="jinbe-removebg-preview.png" alt="Jinbe" class="character-image" data-parallax>
+        </div>
+
+        <div class="wanted-poster">
+            <img src="wantedblank2.jpg" alt="wanted" class="wanted-bg">
+            <img src="jinbe.jpg" alt="Jinbe" class="wanted-face">
+            <div class="wanted-name">JINBE</div>
+            <div class="wanted-amount">฿1,100,000,000</div>
+        </div>
+
+        <button class="next-button"><span class="btn-text">NEXT</span><span class="btn-arrow">›</span></button>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
