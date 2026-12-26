@@ -5,20 +5,12 @@ import os
 
 # List of character images
 images = [
-    'monkeyDluffy.jpg',
-    'zoro.jpg',
-    'nami.jpg',
-    'usopp.jpg',
-    'sanji.jpg',
-    'tonytonychopper.jpg',
-    'nicorobin.png',
-    'franky.jpg',
-    'brook.jpg',
-    'jinbe.jpg'
+    'zoro.jpg', 'nami.jpg', 'usopp.png', 'sanji.jpg',
+    'tonytonychopper.jpg', 'nicorobin.png', 'jinbe.jpg',
 ]
 
 # Get the current directory
-current_dir = os.path.dirname(os.path.abspath(__file__))
+current_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', 'assets', 'images'))
 
 print("🎨 Starting background removal process...\n")
 

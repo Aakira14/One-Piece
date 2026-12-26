@@ -2,6 +2,16 @@
 
 A static website built with HTML, CSS, and vanilla JavaScript.
 
+## Project structure
+
+- `index.html` — page entry point
+- `css/style.css` — page styles
+- `js/script.js` — crew navigation, splash button, and effects
+- `assets/images/` — images used by the page
+- `tools/` — optional image-processing utility (not needed to deploy)
+
+Keep image filenames and references in `index.html` and `css/style.css` exactly cased; Vercel uses a case-sensitive filesystem.
+
 ## Run locally
 
 From this folder, run:
@@ -14,13 +24,11 @@ Then open <http://localhost:8000>.
 
 ## Deploy to Vercel
 
-Import this GitHub repository into Vercel and use these project settings:
+Import this repository into Vercel and use:
 
 - Framework Preset: **Other**
 - Root Directory: repository root (`.`)
 - Build Command: leave blank
 - Output Directory: `.`
 
-The site files and their image assets stay together in the repository root. Keep file names and references in `index.html` and `style.css` exactly cased; Vercel uses a case-sensitive filesystem.
-
-The three local OST recordings are excluded from GitHub. The page does not include their player controls.
+The site is static and needs no build step. The three local OST recordings remain excluded from GitHub; their player controls are not part of the page.

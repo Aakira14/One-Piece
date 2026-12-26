@@ -40,6 +40,12 @@ let current  = 0;
 let locked   = false;
 
 /* ── Splash ─────────────────────────────────────────── */
+splashBtn.addEventListener('click', () => {
+    splash.classList.add('hidden');
+    sections[0].classList.add('active');
+    updateUI();
+});
+
 /* ── Nav Dots ───────────────────────────────────────── */
 sections.forEach((_, i) => {
     const d = document.createElement('button');

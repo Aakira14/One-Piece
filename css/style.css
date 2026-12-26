@@ -23,7 +23,7 @@ body { font-family:var(--font-b); background:#000; color:#f0f0f0; overflow:hidde
 
 .splash-ocean {
     position:absolute; inset:0;
-    background: url('wavetexture1.jpg') repeat center/400px,
+    background: url('../assets/images/wavetexture1.jpg') repeat center/400px,
                 linear-gradient(160deg,#000 0%,#0a0510 40%,#0d0005 100%);
     opacity:0.12;
     animation:waveShift 12s linear infinite;
@@ -181,7 +181,7 @@ body { font-family:var(--font-b); background:#000; color:#f0f0f0; overflow:hidde
 /* ── Wave BG ────────────────────────────────────────── */
 .wave-bg {
     position:absolute; inset:0; pointer-events:none; z-index:1;
-    background:url('wavetexture1.jpg') repeat center/400px;
+    background:url('../assets/images/wavetexture1.jpg') repeat center/400px;
     opacity:0.04;
     animation:waveShift 20s linear infinite;
 }
