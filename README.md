@@ -1,34 +1,82 @@
-# One Piece — Straw Hat Crew
+# ☠️ ONE PIECE — STRAW HAT CREW
 
-A static website built with HTML, CSS, and vanilla JavaScript.
+### *"Set sail and meet the legendary Straw Hat Pirates!"*
 
-## Project structure
+An animated and interactive character showcase inspired by the world of **One Piece**.
 
-- `index.html` — page entry point
-- `css/style.css` — page styles
-- `js/script.js` — crew navigation, splash button, and effects
-- `assets/images/` — images used by the page
-- `tools/` — optional image-processing utility (not needed to deploy)
+Step into the world of the Straw Hat Crew through a visually immersive web experience featuring character demonstrations, smooth animations, interactive navigation, and an anime-inspired atmosphere.
 
-Keep image filenames and references in `index.html` and `css/style.css` exactly cased; Vercel uses a case-sensitive filesystem.
+## 🎬 WATCH THE EXPERIENCE
 
-## Run locally
+<p align="center">
+  <a href="https://www.youtube.com/shorts/00dQqdYUixg">
+    <img src="https://img.youtube.com/vi/00dQqdYUixg/maxresdefault.jpg"
+         alt="One Piece Website Demonstration"
+         width="850">
+  </a>
+</p>
 
-From this folder, run:
+<p align="center">
+  ▶️ Click the preview to watch the website demonstration!
+</p>
 
-```powershell
+## 🌊 THE EXPERIENCE
+
+- 🏴‍☠️ **Straw Hat Crew Showcase** — Explore the iconic characters of the crew.
+- ✨ **Animated Interface** — Enjoy transitions and visual effects throughout the experience.
+- 🧭 **Interactive Navigation** — Navigate between character demonstrations.
+- 🎨 **Anime-inspired Design** — A visual experience inspired by the adventurous world of One Piece.
+
+## 🛠️ BUILT WITH
+
+- HTML5
+- CSS3
+- Vanilla JavaScript
+
+Created using pure frontend technologies, without any frameworks or complicated build tools.
+
+## 🚀 RUN LOCALLY
+
+Want to explore it on your own machine?
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Aakira14/One-Piece.git
+```
+
+Enter the project folder:
+
+```bash
+cd One-Piece
+```
+
+Start a local server:
+
+```bash
 python -m http.server 8000
 ```
 
-Then open <http://localhost:8000>.
+Open your browser at:
 
-## Deploy to Vercel
+`http://localhost:8000`
 
-Import this repository into Vercel and use:
+## 🌐 LIVE DEMO
 
-- Framework Preset: **Other**
-- Root Directory: repository root (`.`)
-- Build Command: leave blank
-- Output Directory: `.`
+**[🚀 Explore the Website](https://one-piece-blush.vercel.app/)**
 
-The site is static and needs no build step. The three local OST recordings remain excluded from GitHub; their player controls are not part of the page.
+## 🏴‍☠️ ABOUT THIS PROJECT
+
+This is a fan-made frontend project created to experiment with animations, interactive web design, and character presentation.
+
+Inspired by **One Piece**, the legendary manga and anime created by Eiichiro Oda.
+
+This project is unofficial and is not affiliated with, endorsed by, or associated with the original creators or rights holders.
+
+---
+
+<p align="center">
+  ### ☠️ THE ADVENTURE NEVER ENDS
+  <br>
+  <i>"The Grand Line is waiting. Set sail!"</i>
+</p>
