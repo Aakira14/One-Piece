@@ -35,15 +35,49 @@ const container   = document.getElementById('scroll-container');
 const sections    = [...document.querySelectorAll('.character-section')];
 const progressEl  = document.getElementById('progress-bar');
 const navDotsEl   = document.getElementById('nav-dots');
+const audioBg     = document.getElementById('audio-bg');
+const audioSplash = document.getElementById('audio-splash');
+const audioBinks  = document.getElementById('audio-binks');
+const btnMute     = document.getElementById('btn-mute');
+const btnBinks    = document.getElementById('btn-binks');
 
 let current  = 0;
 let locked   = false;
+let muted    = false;
+let binksOn  = false;
 
-/* ── Splash ─────────────────────────────────────────── */
+/* ── Splash + local audio ────────────────────────────── */
+audioSplash.volume = 0.5;
+audioSplash.play().catch(() => {});
+
 splashBtn.addEventListener('click', () => {
     splash.classList.add('hidden');
+    audioSplash.pause();
+    audioBg.volume = 0.35;
+    audioBg.play().catch(() => {});
     sections[0].classList.add('active');
     updateUI();
+});
+
+btnMute.addEventListener('click', () => {
+    muted = !muted;
+    audioBg.muted = muted;
+    audioBinks.muted = muted;
+    btnMute.classList.toggle('active', !muted);
+    btnMute.textContent = muted ? '🔇' : '♪';
+});
+
+btnBinks.addEventListener('click', () => {
+    binksOn = !binksOn;
+    btnBinks.classList.toggle('active', binksOn);
+    if (binksOn) {
+        audioBg.pause();
+        audioBinks.volume = 0.4;
+        audioBinks.play().catch(() => {});
+    } else {
+        audioBinks.pause();
+        audioBg.play().catch(() => {});
+    }
 });
 
 /* ── Nav Dots ───────────────────────────────────────── */
